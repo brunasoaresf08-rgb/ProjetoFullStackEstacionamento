@@ -1,7 +1,7 @@
 {
   "name": "aulabackend",
   "version": "1.0.0",
-  "description": "",
+  "description": "\"# aulabackend\" \r \"# aulabackend\"",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -14,5 +14,14 @@
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "mysql2": "^3.15.0"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brunasoaresf08-rgb/aulabackend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brunasoaresf08-rgb/aulabackend/issues"
+  },
+  "homepage": "https://github.com/brunasoaresf08-rgb/aulabackend#readme"
 }
